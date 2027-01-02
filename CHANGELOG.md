@@ -6,6 +6,12 @@ The top `## ` header is always the most recent version  `## vX.Y.Z`, exact 
 and that header is the source of truth the release workflow reads. Adding a
 new top block to this file is what cuts a release.
 
+## v0.8.2
+
+### Changed
+
+- Contributors need Composer 2.11 or later. Dependency updates wait 14 days after each release. Applications that install this package keep their own Composer requirements and update policy.
+
 ## v0.8.1
 
 ### Changed
