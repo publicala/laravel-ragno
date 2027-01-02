@@ -30,6 +30,7 @@
         "illuminate/support": "^12.0|^13.0"
     },
     "require-dev": {
+        "composer": ">=2.11.0",
         "driftingly/rector-laravel": "^2.0",
         "larastan/larastan": "^3.10",
         "laravel/nightwatch": "^1.30",
@@ -64,6 +65,12 @@
         }
     },
     "config": {
+        "policy": {
+            "cooldown": {
+                "period": "14 days",
+                "audit": "report"
+            }
+        },
         "sort-packages": true,
         "allow-plugins": {
             "pestphp/pest-plugin": true
