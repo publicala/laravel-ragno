@@ -6,6 +6,12 @@ The top `## ` header is always the most recent version  `## vX.Y.Z`, exact 
 and that header is the source of truth the release workflow reads. Adding a
 new top block to this file is what cuts a release.
 
+## v0.8.3
+
+### Fixed
+
+- Check Composer 2.11 before resolving dependencies in the checkout. Keep GitHub dependency updates working with the managed Composer version.
+
 ## v0.8.2
 
 ### Changed
